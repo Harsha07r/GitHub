@@ -1,0 +1,72 @@
+/* Navbar base styles */
+.navbar {
+  background-color: rgb(240, 240, 240) !important;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.5rem 1rem;
+  position: relative;
+  z-index: 1000;
+}
+
+/* Logo */
+.navbar-brand-logo {
+  width: 160px;
+  height: auto;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+
+.navbar-brand-logo:hover {
+  transform: scale(1.05);
+}
+
+/* Nav links */
+.nav-link {
+  color: #333 !important;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #007bff !important;
+  transform: scale(1.05);
+}
+
+/* Icons */
+.navbar-icons {
+  display: flex;
+  gap: 1rem;
+}
+
+.navbar-icons a {
+  color: #333;
+  transition: color 0.3s ease;
+}
+
+.navbar-icons a:hover {
+  color: #007bff;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 991.98px) {
+  .navbar-brand-logo {
+    width: 120px !important;
+  }
+  
+  .navbar-collapse {
+    text-align: center;
+  }
+
+  .navbar-collapse .nav-link {
+    display: block;
+    padding: 0.75rem;
+    margin: 0.25rem 0;
+    border-radius: 6px;
+  }
+
+  .navbar-collapse .nav-link:hover {
+    background: #f8f9fa;
+  }
+}
